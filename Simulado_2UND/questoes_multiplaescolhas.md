@@ -18,8 +18,8 @@ Questão 6:
 a) 10
 
 f(4): Como 4 não é <= 1, retorna 4 + f(3)
-f(3): Como 4 não é <= 1, retorna 3 + f(2)
-f(2): Como 4 não é <= 1, retorna 2 + f(1)
+f(3): Como 3 não é <= 1, retorna 3 + f(2)
+f(2): Como 2 não é <= 1, retorna 2 + f(1)
 f(1): Como 1 <= 1 é verdadeiro, cai na condição de parada (if) e retorna 1
 
 Ficando:
